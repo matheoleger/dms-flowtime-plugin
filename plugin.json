@@ -1,0 +1,13 @@
+{
+  "id": "dankFlowtime",
+  "name": "Dank Flowtime",
+  "description": "Productivity timer follow the Flowtime method.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "Smoowy",
+  "icon": "timer",
+  "firstParty": false,
+  "component": "./DankFlowtimeWidget.qml",
+  "settings": "./DankFlowtimeSettings.qml",
+  "permissions": ["settings_read", "settings_write"]
+}
